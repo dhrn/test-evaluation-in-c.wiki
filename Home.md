@@ -1,0 +1,3 @@
+Welcome to the test-evaluation-in-c wiki!
+
+This system evaluate the answer for the given question by giving input  via keyboard .The questions  stored in one directory on our Hard disk and which fetched by using C compiler where it is programmed to get one by one .Finally result are displayed .Login name and password are provided for user name. Initially  C Graphics and mouse are integrated in our project for effective usage of the system.
